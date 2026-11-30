@@ -1,0 +1,324 @@
+% Standalone replacement for the model section. Requires revtex4-2, amsmath, amssymb.
+% Higher-order prescription and hidden-radiation domain remain OPEN.
+\section{Electroweak quirks: model and analytical predictions}
+\label{sec:model}
+
+\subsection{Gauge structure and assumptions}
+We consider separately two minimal extensions of the Standard Model (SM),
+with gauge group $G_{\rm SM}\times SU(N_{\rm IC})$, $N_{\rm IC}\geq2$.
+Each contains a single vectorlike Dirac fermion multiplet, fundamental under
+infracolor and singlet under QCD,
+\begin{align}
+ Q_D&=(D^+,D^0)^T,\quad (T,Y)=(1/2,1/2),\\
+ Q_T&=(T^+,T^0,T^-)^T,\quad (T,Y)=(1,0).
+\end{align}
+In the triplet $T^-$ is an independent Dirac field, not the antiparticle
+of $T^+$. Each field has a distinct antiparticle. The two representations
+are alternative models, not simultaneously present. Our minimal
+renormalizable Lagrangian is
+\begin{equation}
+ {\cal L}={\cal L}_{\rm SM}-\frac14 G^A_{\mu\nu}G^{A\mu\nu}
+ +\overline Q(i\gamma^\mu D_\mu-M_{\rm tree})Q,
+\end{equation}
+where $G^A_{\mu\nu}$ denotes the infracolor field strength and
+\begin{equation}
+ D_\mu=\partial_\mu-i g_2 W_\mu^a T^a
+ -i g_1 Y B_\mu-i g_{\rm IC}G_\mu^A t^A.
+\end{equation}
+Here $t^A$ is a fundamental infracolor generator and $T^a$ acts in
+the indicated weak representation. Both chiralities have the same gauge
+representation; the Dirac mass is gauge invariant and gauge anomalies
+cancel. We impose conserved vector quirk number and no additional
+infracolor-charged matter. A Higgs Yukawa coupling between members of
+a single such multiplet is forbidden by the weak quantum numbers, and
+mixing with ordinary SM fermions is forbidden by infracolor.
+Higher-dimensional operators and extra electroweak multiplets are outside
+the model definition. No cosmological dark-matter assumption is made.
+
+We use $M$ as the reference charged mass in the numerical phenomenology,
+with $M_0=M-\Delta$ after electroweak radiative splitting. At leading
+order the hard amplitude uses a common tree mass $M$ for the components;
+identifying it with the charged mass is a finite-order approximation,
+not an independent gauge-breaking mass term. Strictly, in a confining
+theory these masses denote short-distance heavy-particle matching
+parameters supplemented by the perturbative electroweak mass difference;
+free quirks are not asymptotic states.
+
+\subsection{Gauge currents and production channels}
+Writing $q_i=T_{3i}+Y$, $s_W=\sin\theta_W$, $c_W=\cos\theta_W$
+and $e=g_2s_W$, the interactions with the electroweak gauge bosons are
+\begin{align}
+ {\cal L}_{\rm EW}={}&e A_\mu\sum_i q_i\overline Q_i\gamma^\mu Q_i
+ +\frac{g_2}{c_W}Z_\mu\sum_i (T_{3i}-q_i s_W^2)
+ \overline Q_i\gamma^\mu Q_i \nonumber\\
+ &+\frac{g_2}{\sqrt2}\left[
+ W^+_\mu\overline Q\gamma^\mu T^+Q+
+ W^-_\mu\overline Q\gamma^\mu T^-Q\right].
+\end{align}
+The generator matrix elements are
+$\langle T,m+1|T^+|T,m\rangle=
+\sqrt{T(T+1)-m(m+1)}$.
+The squared adjacent-state matrix element is denoted $\kappa$,
+equal to one for the doublet and two for the triplet.
+In particular the neutral doublet has $g_{Z D^0}=-g_2/(2c_W)$,
+whereas $g_{ZT^0}=0$.
+
+At Born Drell--Yan order, the doublet permits $D^+\overline D^+$,
+$D^0\overline D^0$, $D^+\overline D^0$ and $D^0\overline D^+$.
+The triplet permits $T^+\overline T^+$, $T^-\overline T^-$,
+$T^+\overline T^0$, $T^0\overline T^+$,
+$T^0\overline T^-$ and $T^-\overline T^0$.
+Here the bar denotes the antiparticle of the indicated field, reversing
+its electric charge. Neutral-doublet pair production is relevant to
+inclusive invisible signatures even though it produces no charged
+endpoint at birth. The neutral triplet has no diagonal tree-level
+photon or $Z$ coupling. Photon-initiated and vector-boson-fusion
+production are not included in this Drell--Yan inventory.
+
+For massless initial quarks and equal final masses, a useful independent
+partonic reference follows from
+\begin{equation}
+ {\cal M}=\sum_{h=L,R}C_h(\hat s)
+ [\overline v_q\gamma^\mu P_h u_q]
+ [\overline u_Q\gamma_\mu v_Q],
+\end{equation}
+with
+\begin{align}
+ C_h^{\rm NC}={}&\frac{e^2q_q q_i}{\hat s}
+ +\frac{g_{Zq,h}g_{ZQ_i}}{\hat s-m_Z^2+i m_Z\Gamma_Z},\\
+ C_L^{\rm CC}={}&
+ \frac{g_2^2 V_{ij}\sqrt{\kappa}/2}
+ {\hat s-m_W^2+i m_W\Gamma_W},\quad C_R^{\rm CC}=0,
+\end{align}
+where the CKM element is conjugated for the charge-conjugate channel,
+$g_{Zq,L}=g_2(T_{3q}-q_qs_W^2)/c_W$ and
+$g_{Zq,R}=-g_2q_qs_W^2/c_W$.
+Writing $\beta=\sqrt{1-4M^2/\hat s}$ and $N_c=3$,
+spin and QCD-color averaging gives
+\begin{align}
+ \frac{d\hat\sigma}{d\cos\theta}
+ &=\frac{N_{\rm IC}\beta\hat s}{64\pi N_c}
+ (|C_L|^2+|C_R|^2)
+ (2-\beta^2\sin^2\theta),\\
+ \hat\sigma&=\frac{N_{\rm IC}\beta\hat s}{24\pi N_c}
+ (|C_L|^2+|C_R|^2)
+ \left(1+\frac{2M^2}{\hat s}\right).
+\end{align}
+These expressions retain photon--$Z$ interference and fix the
+normalization for each distinct Dirac final state. In the spectator
+approximation, one hidden-color index gives the hard-scattering reference
+and multiplication by $N_{\rm IC}$ is performed once. A one-index
+reference is not an $SU(1)$ confining model. QCD corrections to
+Drell--Yan production leave this multiplicity structure unchanged;
+hidden gauge corrections need not.
+
+\subsection{Radiative mass splitting}
+The common tree mass is split by electroweak gauge loops
+\cite{ThomasWells:1998,Cirelli:2005}. Define
+\begin{equation}
+ f(r)=2\int_0^1 dx\,(1+x)\ln[x^2+(1-x)r^2],
+ \quad f(0)=-5.
+ \label{eq:dm}
+\end{equation}
+For two members $i,j$ of the same multiplet,
+\begin{align}
+ M_i-M_j={\alpha_2 M\over4\pi}\bigg[&
+ (T_{3i}^2-T_{3j}^2)f(r_W)
+ \nonumber\\
+ &+{(T_{3j}-s_W^2q_j)^2-(T_{3i}-s_W^2q_i)^2
+ \over c_W^2}f(r_Z)\nonumber\\
+ &+s_W^2(q_j^2-q_i^2)f(0)\bigg],
+\end{align}
+where $r_V=m_V/M$ and $\alpha_2=g_2^2/(4\pi)$.
+The common ultraviolet contribution cancels because the sum of squared
+gauge couplings is fixed by the representation. For the charged-neutral
+splitting $\Delta=M-M_0>0$ this gives
+\begin{align}
+ \Delta_D&=\frac{\alpha M}{4\pi}[f(r_Z)-f(0)],\\
+ \Delta_T&=\frac{\alpha_2 M}{4\pi}
+ [f(r_W)-c_W^2 f(r_Z)-s_W^2 f(0)].
+\end{align}
+The charged triplet components have the same mass.
+Using $f(r)=f(0)+2\pi r+{\cal O}(r^2)$,
+\begin{equation}
+ \Delta_D\to\frac{\alpha m_Z}{2},\qquad
+ \Delta_T\to\alpha_2m_W\sin^2(\theta_W/2).
+ \label{eq:dmasym}
+\end{equation}
+For the illustrative one-loop input set
+$m_W=80.377$~GeV, $m_Z=91.1876$~GeV,
+$\alpha^{-1}=127.95$ and $s_W^2=1-m_W^2/m_Z^2$,
+these limits are 356 and 167~MeV, respectively.
+This is a specified leading-order input prescription, not an
+on-shell $\alpha(0)$ or complete higher-order renormalization scheme.
+Pure infracolor interactions respect the electroweak multiplet degeneracy
+in the absence of electroweak breaking; mixed infracolor-electroweak
+corrections are not computed here.
+
+\subsection{Weak decays and exact leading-order widths}
+At $\Delta\ll m_W$ the charged current is described by the
+four-Fermi amplitude
+\begin{equation}
+ {\cal M}_\ell=\sqrt{2\kappa}\,G_F
+ [\overline u_0\gamma^\mu u_+]
+ [\overline u_\nu\gamma_\mu(1-\gamma_5)v_\ell]
+\end{equation}
+for a positively charged parent, with conjugate amplitudes otherwise.
+We neglect neutrino masses and average over the parent spin.
+All decay products of the weak current are infracolor singlets, while
+the heavy daughter retains the parent's fundamental or antifundamental
+index. There is no factor $N_{\rm IC}$ in the width of one endpoint.
+
+Let $P,p$ be the parent and daughter momenta, $q=P-p$, $s=q^2$,
+$m=M_0$, and $D=M^2-m^2$. Introduce
+\begin{align}
+ k(s)&=\frac{\sqrt{(\Delta^2-s)((M+m)^2-s)}}{2M},\\
+ L(s)&=D^2-s\Delta^2,\\
+ U(s)&=L(s)+2s(M^2+m^2-s-4Mm).
+\end{align}
+They follow from the spin-averaged vector tensor
+\begin{equation}
+ H^{\mu\nu}=2[p^\mu P^\nu+p^\nu P^\mu
+ -g^{\mu\nu}(p\cdot P-Mm)]
+\end{equation}
+with metric $(+,-,-,-)$:
+$L=s H^{\mu\nu}q_\mu q_\nu/s$ and
+$U=s H^{\mu\nu}(-g_{\mu\nu}+q_\mu q_\nu/s)$.
+After integrating the lepton angles, the exact finite-mass spectrum
+at leading four-Fermi order is
+\begin{align}
+ \frac{d\Gamma_\ell}{ds}
+ &=\frac{\kappa G_F^2 k(s)}{24\pi^3 M^2}
+ (1-r)^2\nonumber\\
+ &\quad\times[(1+r/2)U(s)+3rL(s)/2],
+ \qquad r=\frac{m_\ell^2}{s},
+ \label{eq:exactlepton}
+\end{align}
+for $m_\ell^2\le s\le\Delta^2$. In particular the massive-lepton
+longitudinal contribution is retained.
+For a single charged pion with $f_\pi\simeq130.4$~MeV,
+\begin{equation}
+ \Gamma_\pi=
+ \frac{\kappa G_F^2|V_{ud}|^2 f_\pi^2}{4\pi M^2}
+ k(m_\pi^2)L(m_\pi^2).
+ \label{eq:exactpion}
+\end{equation}
+It vanishes for $\Delta\le m_\pi$. In the static heavy-source limit,
+\begin{align}
+ \Gamma_\pi&\to
+ \frac{\kappa G_F^2|V_{ud}|^2 f_\pi^2}{\pi}
+ \Delta^3\sqrt{1-m_\pi^2/\Delta^2},\\
+ \Gamma_\ell&\to
+ \frac{\kappa G_F^2\Delta^5}{15\pi^3}F(m_\ell/\Delta),\\
+ F(x)&=30\int_x^1 du\,u\sqrt{u^2-x^2}(1-u)^2 .
+\end{align}
+Here $F(0)=1$. These equations define the analytical lifetime
+and differential benchmarks, independently of any decay generator.
+
+For the doublet, the $\pi^\pm\pi^0$ threshold is also open in the
+mass range considered. In the transverse isovector approximation,
+with scalar isospin-breaking contributions neglected,
+\begin{align}
+ \frac{d\Gamma_{\pi\pi}}{ds}
+ &=\left.\frac{d\Gamma_\ell}{ds}\right|_{m_\ell=0}
+ R_{\pi\pi}(s),\\
+ R_{\pi\pi}(s)&=\frac{|V_{ud}|^2}{4}
+ \frac{\lambda^{3/2}(s,m_{\pi^\pm}^2,m_{\pi^0}^2)}{s^3}
+ |F_\pi(s)|^2,
+\end{align}
+above $(m_{\pi^\pm}+m_{\pi^0})^2$ and zero below,
+where $\lambda(a,b,c)=(a-b-c)^2-4bc$.
+A final numerical prescription must use the same normalized hadronic
+form factor in integrated widths and differential distributions.
+For the minimal benchmark range the kaon, three-pion and tau thresholds
+are closed. Radiative modes and virtual QED corrections must be treated
+consistently when comparing precision inclusive rates.
+
+\begin{table}[t]
+\caption{Leading-order reference values using the stated electroweak
+inputs and Eqs.~(\ref{eq:exactlepton}) and (\ref{eq:exactpion}).
+Lifetimes include $\pi,e,\mu$ only, not dipions or radiative
+corrections. They are analytical benchmarks, not final precision
+predictions.}
+\label{tab:model}
+\begin{ruledtabular}
+\begin{tabular}{lrrrr}
+$M$ (GeV)&300&500&1000&2000\\
+\hline
+$\Delta_D$ (MeV)&313.55&328.86&341.80&348.84\\
+$c\tau_D$ (mm)&9.546&8.118&7.123&6.648\\
+$\Delta_T$ (MeV)&164.02&165.70&166.58&166.84\\
+$c\tau_T$ (mm)&59.50&56.23&54.63&54.16
+\end{tabular}
+\end{ruledtabular}
+\end{table}
+At $M=500$~GeV the three-channel pion branching fractions are
+92.55\% and 97.67\% for doublet and triplet, respectively, and the
+pion rest-frame momenta are 297.7 and 89.3~MeV.
+The latter are recoil momenta, not universal laboratory kink angles.
+The proper decay length is $\hbar c/\Gamma_{\rm tot}$.
+For fixed $M=500$~GeV, shifting the input splitting down by 3~MeV
+increases the three-channel lifetime by 3.15\% (doublet) and
+10.79\% (triplet). This is a sensitivity test, not an assigned
+theory uncertainty.
+Higher-order electroweak splitting and inclusive weak decay
+calculations for winos and Higgsinos provide relevant comparisons
+(Refs.~\cite{Ibe:2012splitting,Ibe:2022wino,Ibe:2023higgsino}).
+Their applicability to the Dirac spectator-infracolor model must be
+established at the amplitude and input-scheme level before adopting
+their precision central values.
+
+\subsection{Classical string limit and analytic transport references}
+The physical tension is defined as $\sigma=\Lambda^2$ in natural
+units; this $\Lambda$ is not assumed to be the renormalization-group
+scale $\Lambda_{\overline{\rm MS}}$.
+In the long-string regime the leading conservative dynamics follows
+from the massive-endpoint Nambu--Goto action,
+\begin{equation}
+ S=-\sum_{a=1}^2 M_a\int d\tau_a
+ -\sigma\int d^2\xi\sqrt{-\det h_{ab}},
+\end{equation}
+where $h_{ab}=\partial_a X^\mu\partial_b X_\mu$ is the induced metric.
+Electromagnetic endpoint couplings and material interactions are
+added separately. In a straight-string, symmetric pair rest frame,
+with initial momenta $\pm p_*$, equal masses $M$ and no external
+forces, the outbound momentum satisfies
+\begin{equation}
+ p(t)=p_*-\sigma t,\quad t_{\rm turn}=p_*/\sigma .
+\end{equation}
+Energy conservation, $2E(t)+\sigma\ell(t)=2E_*$,
+gives the maximum separation
+$\ell_{\max}=2(E_*-M)/\sigma$, and the accumulated proper time to
+the first turn is
+\begin{equation}
+ \tau_{\rm turn}=\frac{M}{\sigma}
+ \operatorname{arsinh}(p_*/M).
+\end{equation}
+These are exact references in the stated one-dimensional conservative
+limit, not universal laboratory stopping lengths.
+For an endpoint with a constant proper weak width,
+\begin{equation}
+ {\cal P}_{\rm survive}(t)=
+ \exp[-\Gamma\int_0^t dt'\,M/E(t')],
+\end{equation}
+so the probability of reaching the first turn before weak decay in
+this idealized case is $\exp(-\Gamma\tau_{\rm turn})$.
+A fixed spatial exponential with the initial boost is not equivalent
+when the string changes the momentum.
+
+The decay is treated locally: if the string configuration is continuous
+through the transition, conservation of four-momentum requires
+$P=p+\sum_j k_j$. The heavy daughter inherits the string endpoint,
+but its mass and momentum change. Subsequent dynamics must conserve
+the total endpoint-plus-string energy and momentum in vacuum, not
+just the two heavy-particle momenta.
+The scale hierarchy $M\gg\Delta\gg\Lambda$ supports a local weak
+transition approximation; it does not by itself prove that hidden
+radiation or annihilation can be neglected. With no light hidden
+fundamentals, Schwinger-like string breaking by heavy pair production
+is exponentially suppressed, parametrically $\exp(-\pi M^2/\sigma)$
+\cite{KangLuty:2008}. Endpoint annihilation at short separations,
+glueball radiation, and electromagnetic radiation require separate
+estimates or an explicit domain restriction.
+The conservative string and spectator production approximations are
+therefore conditional, not a fully calculated hidden-sector prediction.
