@@ -4,7 +4,10 @@
 \label{sec:model}
 
 \subsection{Gauge structure and assumptions}
-We consider separately two minimal extensions of the Standard Model (SM),
+Following the established macroscopic-quirk framework
+\cite{KangLuty:2008}, and the vectorlike electroweak multiplet
+phenomenology of Refs.~\cite{ThomasWells:1998,Cirelli:2005},
+we consider separately two minimal extensions of the Standard Model (SM),
 with gauge group $G_{\rm SM}\times SU(N_{\rm IC})$, $N_{\rm IC}\geq2$.
 Each contains a single vectorlike Dirac fermion multiplet, fundamental under
 infracolor and singlet under QCD,
@@ -14,8 +17,8 @@ infracolor and singlet under QCD,
 \end{align}
 In the triplet $T^-$ is an independent Dirac field, not the antiparticle
 of $T^+$. Each field has a distinct antiparticle. The two representations
-are alternative models, not simultaneously present. Our minimal
-renormalizable Lagrangian is
+are alternative models, not simultaneously present. The minimal
+renormalizable Lagrangian used here is
 \begin{equation}
  {\cal L}={\cal L}_{\rm SM}-\frac14 G^A_{\mu\nu}G^{A\mu\nu}
  +\overline Q(i\gamma^\mu D_\mu-M_{\rm tree})Q,
@@ -46,7 +49,8 @@ free quirks are not asymptotic states.
 
 \subsection{Gauge currents and production channels}
 Writing $q_i=T_{3i}+Y$, $s_W=\sin\theta_W$, $c_W=\cos\theta_W$
-and $e=g_2s_W$, the interactions with the electroweak gauge bosons are
+and $e=g_2s_W$, the standard electroweak covariant derivative
+gives the gauge currents \cite{ThomasWells:1998,Cirelli:2005}
 \begin{align}
  {\cal L}_{\rm EW}={}&e A_\mu\sum_i q_i\overline Q_i\gamma^\mu Q_i
  +\frac{g_2}{c_W}Z_\mu\sum_i (T_{3i}-q_i s_W^2)
@@ -75,8 +79,9 @@ endpoint at birth. The neutral triplet has no diagonal tree-level
 photon or $Z$ coupling. Photon-initiated and vector-boson-fusion
 production are not included in this Drell--Yan inventory.
 
-For massless initial quarks and equal final masses, a useful independent
-partonic reference follows from
+For massless initial quarks and equal final masses, the standard Born
+Drell--Yan amplitude provides a normalization check for subsequent
+numerical event generation:
 \begin{equation}
  {\cal M}=\sum_{h=L,R}C_h(\hat s)
  [\overline v_q\gamma^\mu P_h u_q]
@@ -156,8 +161,12 @@ in the absence of electroweak breaking; mixed infracolor-electroweak
 corrections are not computed here.
 
 \subsection{Weak decays and exact leading-order widths}
+Charged-to-neutral weak transitions of electroweak multiplets are
+well established \cite{ThomasWells:1998,Cirelli:2005,Ibe:2022wino,Ibe:2023higgsino}.
+Weak transitions have also been considered in quirk models
+\cite{Harnik:2011,ForsythLowTenney:2025}.
 At $\Delta\ll m_W$ the charged current is described by the
-four-Fermi amplitude
+standard four-Fermi amplitude
 \begin{equation}
  {\cal M}_\ell=\sqrt{2\kappa}\,G_F
  [\overline u_0\gamma^\mu u_+]
@@ -184,7 +193,11 @@ They follow from the spin-averaged vector tensor
 with metric $(+,-,-,-)$:
 $L=s H^{\mu\nu}q_\mu q_\nu/s$ and
 $U=s H^{\mu\nu}(-g_{\mu\nu}+q_\mu q_\nu/s)$.
-After integrating the lepton angles, the exact finite-mass spectrum
+For validation of the event generator, we express the standard
+tree-level weak decay calculation in a finite-mass tensor form
+(cf.~Refs.~\cite{Ibe:2022wino,Ibe:2023higgsino}); no new decay
+mechanism or claim of priority for these expressions is intended.
+After integrating the lepton angles, the finite-mass spectrum
 at leading four-Fermi order is
 \begin{align}
  \frac{d\Gamma_\ell}{ds}
@@ -212,8 +225,9 @@ It vanishes for $\Delta\le m_\pi$. In the static heavy-source limit,
  \frac{\kappa G_F^2\Delta^5}{15\pi^3}F(m_\ell/\Delta),\\
  F(x)&=30\int_x^1 du\,u\sqrt{u^2-x^2}(1-u)^2 .
 \end{align}
-Here $F(0)=1$. These equations define the analytical lifetime
-and differential benchmarks, independently of any decay generator.
+Here $F(0)=1$. These standard weak-decay results, evaluated for the stated model
+parameters, define lifetime and differential validation benchmarks
+independently of any decay generator.
 
 For the doublet, the $\pi^\pm\pi^0$ threshold is also open in the
 mass range considered. In the transverse isovector approximation,
@@ -230,6 +244,9 @@ above $(m_{\pi^\pm}+m_{\pi^0})^2$ and zero below,
 where $\lambda(a,b,c)=(a-b-c)^2-4bc$.
 A final numerical prescription must use the same normalized hadronic
 form factor in integrated widths and differential distributions.
+The Gounaris--Sakurai parametrization is an established option
+\cite{GounarisSakurai:1968}; for precision charged-current spectral
+functions and radiative corrections see Ref.~\cite{Ibe:2023higgsino}.
 For the minimal benchmark range the kaon, three-pion and tau thresholds
 are closed. Radiative modes and virtual QED corrections must be treated
 consistently when comparing precision inclusive rates.
@@ -263,7 +280,7 @@ increases the three-channel lifetime by 3.15\% (doublet) and
 theory uncertainty.
 Higher-order electroweak splitting and inclusive weak decay
 calculations for winos and Higgsinos provide relevant comparisons
-(Refs.~\cite{Ibe:2012splitting,Ibe:2022wino,Ibe:2023higgsino}).
+(Refs.~\cite{Yamada:2009splitting,Ibe:2012splitting,McKayScott:2017splitting,Ibe:2022wino,Ibe:2023higgsino}).
 Their applicability to the Dirac spectator-infracolor model must be
 established at the amplitude and input-scheme level before adopting
 their precision central values.
@@ -273,7 +290,8 @@ The physical tension is defined as $\sigma=\Lambda^2$ in natural
 units; this $\Lambda$ is not assumed to be the renormalization-group
 scale $\Lambda_{\overline{\rm MS}}$.
 In the long-string regime the leading conservative dynamics follows
-from the massive-endpoint Nambu--Goto action,
+from the established massive-endpoint Nambu--Goto description
+\cite{KangLuty:2008,FarinaLow:2017,Li:2020trajectory},
 \begin{equation}
  S=-\sum_{a=1}^2 M_a\int d\tau_a
  -\sigma\int d^2\xi\sqrt{-\det h_{ab}},
@@ -294,14 +312,16 @@ the first turn is
  \tau_{\rm turn}=\frac{M}{\sigma}
  \operatorname{arsinh}(p_*/M).
 \end{equation}
-These are exact references in the stated one-dimensional conservative
-limit, not universal laboratory stopping lengths.
+These standard straight-string solutions are included as validation
+references in the stated one-dimensional conservative limit, not as
+new results or universal laboratory stopping lengths.
 For an endpoint with a constant proper weak width,
 \begin{equation}
  {\cal P}_{\rm survive}(t)=
  \exp[-\Gamma\int_0^t dt'\,M/E(t')],
 \end{equation}
-so the probability of reaching the first turn before weak decay in
+Applying the usual proper-time survival law to this trajectory,
+the probability of reaching the first turn before weak decay in
 this idealized case is $\exp(-\Gamma\tau_{\rm turn})$.
 A fixed spatial exponential with the initial boost is not equivalent
 when the string changes the momentum.
@@ -322,3 +342,9 @@ glueball radiation, and electromagnetic radiation require separate
 estimates or an explicit domain restriction.
 The conservative string and spectator production approximations are
 therefore conditional, not a fully calculated hidden-sector prediction.
+The aim of the present study is to investigate the interplay of these
+established weak-decay and string-dynamics ingredients in the
+macroscopic-string regime and its consequences for collider-search
+acceptance. A claim of originality for any individual analytic
+relation or for this combination requires comparison with prior work;
+we do not assume such priority here.
