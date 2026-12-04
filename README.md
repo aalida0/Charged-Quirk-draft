@@ -1,6 +1,6 @@
 # Charged-Quirk-draft
 
-LaTeX source for *Decaying charged quirks: terminating non-helical tracks from SU(2)-multiplet quirks at the LHC*. Code and numerics live in the companion repo `Charged-Quirk`.
+LaTeX source for *Decaying charged quirks: terminating non-helical tracks from SU(2)-multiplet quirks at the LHC*. Code, models and numerics live in the companion repo `charged-quirks-sim` (earlier template-based results: `Charged-Quirk`).
 
 - `main.tex`: skeleton (revtex4-2, PRD class; EPJC not decided)
 - `refs.bib`: references verified so far; entries marked `note` still need checking
